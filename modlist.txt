@@ -1,17 +1,17 @@
 
 [
 mod name: Malachi Menu
-current hashes: (03afa2fc5c1f520299d8648e9d7fa4a4d52dab9f6c5ac82ed80b9a27245e041a)
-outdated hashes: (ca97b49aca8c5e35aa563f23d87d6464d3661cd5c0167e4625cd3a3202d3dbb4)
+current hashes: (956c6a0ff1f4df0be7ed84c3b8498e371efd5a98c4403a6968e51e9efd8f2378)
+outdated hashes: (03afa2fc5c1f520299d8648e9d7fa4a4d52dab9f6c5ac82ed80b9a27245e041a), (ca97b49aca8c5e35aa563f23d87d6464d3661cd5c0167e4625cd3a3202d3dbb4)
 trusted status: fully trusted
 download: https://github.com/Malachi-the-modder/ownerids/releases/download/Malachis_Menu_Reborn/Malachis_Menu_Reborn.dll
 ]
 [
 mod name: II-REBORN
-current hashes: (26f74523cb4a677b78256ef6c96cc4cb9d8dd72499a34064736c38a0e551e2f9)
-outdated hashes: (4b7148a5012aee3ed99f9c8456f11f51be053910cb274508d6d54ddc683b559e), (1d2688dfb6c2d4e013d81362ee29d82fb8330d976f3017c994721b0da7cf5bdb), (c5086db0938871fa334a35021a8a5bd2f0dd66bf488eafdf5ef4588dc8395a57)
+current hashes: (ce071578fe60a78b85b86b10e2ce20578f3fda845f28960bfbed8b87fcf9f998)
+outdated hashes: (26f74523cb4a677b78256ef6c96cc4cb9d8dd72499a34064736c38a0e551e2f9), (4b7148a5012aee3ed99f9c8456f11f51be053910cb274508d6d54ddc683b559e), (1d2688dfb6c2d4e013d81362ee29d82fb8330d976f3017c994721b0da7cf5bdb), (c5086db0938871fa334a35021a8a5bd2f0dd66bf488eafdf5ef4588dc8395a57)
 trusted status: mostly trusted
-download: https://github.com/iimenu/project/releases/download/1.2.5/ii.Reborn.dll
+download: https://github.com/iimenu/project/releases/download/1.2.6/ii.Reborn.dll
 ]
 [
 mod name: AntiIsrealAuth
