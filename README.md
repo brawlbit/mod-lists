@@ -1,5 +1,5 @@
 # mod list 🥶
-makin this for my mod manager im working on, u can use it too
+probably will update this to be a JSON file soon
 
 # Rubric for trust worthiness 💯
 
